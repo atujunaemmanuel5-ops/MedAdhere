@@ -1,0 +1,30 @@
+column_name,description,data_type,possible_values,may_be_missing
+patient_id,Synthetic identifier (not a model feature),string,SYN00001 to SYN05000,False
+age,Age in years,integer,18 to 90,False
+gender,Gender,categorical,female; male,False
+employment_status,Main employment status,categorical,formal; informal; farming; unemployed; student; retired,False
+education_level,Highest education level,categorical,none; primary; secondary; tertiary,True
+marital_status,Marital status,categorical,single; married; divorced_separated; widowed,False
+location_type,Residence type,categorical,rural; urban,False
+chronic_condition,Primary chronic condition,categorical,hypertension; hiv; diabetes_type2; asthma; heart_disease; epilepsy; depression; chronic_kidney_disease,False
+number_of_chronic_conditions,Count including the primary condition,integer,1 to 4,False
+treatment_duration_months,Months on treatment,integer,1 to 300,False
+number_of_medications,Current medicines,integer,1 to 10,False
+medication_frequency_per_day,Daily dosing occasions,integer,1 to 4,False
+experienced_side_effects,1 = side effects experienced,binary integer,0; 1,False
+severity_of_side_effects,Worst severity; 'none' if no side effects,categorical,none; mild; moderate; severe,False
+monthly_income_category,Relative household income band (no currency thresholds),categorical,very_low; low; middle; high,True
+health_insurance,1 = insured,binary integer,0; 1,False
+distance_to_health_facility_km,"Distance to facility, km",float,0.1 to 80,True
+transport_access,1 = reliable transport,binary integer,0; 1,False
+medication_cost_burden,Perceived cost burden,categorical,low; medium; high,False
+missed_appointments_last_6_months,Appointments missed before prediction time,integer,0 to 24,False
+missed_doses_last_30_days,Doses missed before prediction time (strong proxy; see report),integer,0 to 120,False
+medication_reminder_usage,1 = uses reminders,binary integer,0; 1,False
+social_support_level,Social support,categorical,low; medium; high,True
+health_literacy_level,Health literacy,categorical,low; medium; high,True
+medication_belief,Attitude to medicines,categorical,positive; neutral; negative,True
+medication_availability,How often medicines are obtainable,categorical,always; sometimes; rarely,False
+healthcare_provider_trust,Trust in provider,categorical,low; medium; high,True
+follow_up_frequency,Scheduled follow-up,categorical,weekly; monthly; quarterly,False
+non_adherent,"TARGET: 1 = non-adherent in the following period, 0 = adherent",binary integer,0; 1,False
